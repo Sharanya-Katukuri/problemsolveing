@@ -33,7 +33,7 @@ for j in range(1,21):
 
 # Reverse a number using a while loop. Also can we get the sum of all the digits.
 
-num=12345
+'''num=12345
 sum=0
 rev=0
 while(num>0):
@@ -42,23 +42,23 @@ while(num>0):
     rev=rev*10+ld
     num=num//10
 print("sum of digits:",sum)
-print("reversed number:",rev)
+print("reversed number:",rev)'''
 
 
 # Write a program to count the number of digits in a given number using a while loop. 
 
-num1=123456
+'''num1=123456
 count=0
 while num1>0:
     ld=num1%10
     count+=1
     num1=num1//10
-print(count)
+print(count)'''
 
 
 # Write a program that keeps asking the user to enter numbers until they enter a negative number. Use a while loop.
 
-while True:
+'''while True:
     number=int(input("enter your number:"))
     if number<0:
         print("your enterd a negative number.program stoped")
@@ -66,10 +66,10 @@ while True:
     else:
         print("your entered number:",number)
 
-
+'''
 # Print the first 10 terms of the Fibonacci series using a for loop. 
 
-n=10
+'''n=10
 a=0
 b=1
 
@@ -77,7 +77,64 @@ print("fibonacci series:")
 for i in range(n):
     print(a,end=" ")
     a,b=b,a+b
-
+'''
 
 # Check if a given number is a prime number using a for loop. 
+
+'''num=int(input("enter a number:"))
+is_prime=True
+if num<=1:
+    print("enter greater than one number")
+else:
+    for x in range(2,num):
+        if num%x==0:
+            is_prime=False
+            break
+    if(is_prime):
+        print(f"it is a prime number")
+    else:
+        print("it is not a prime number")'''
+
+
+# Write a program to calculate the factorial of a number using a while loop. 
+
+
+'''num=5
+if num<0:
+    print("factorial does not exists for negative numbers")
+else:
+    factorial=1
+    i=1
+    while i<=num:
+        factorial*=i
+        i+=1
+    print(factorial)'''
+
+
+# Print all numbers from 1 to 100 that are divisible by 3 and 5 using a for loop.
+'''for i in range(1,101):
+    if i%3==0 and i%5==0:
+        print(i)
+'''
+
+# Implement a menu-driven program where the user can choose to:
+# Find the square of a number. 
+# Find the cube of a number. 
+# Exit.
+
+
+num=int(input("enter a number:"))
+op=input("enter operations (square,cube,exit):")
+
+if op=="square":
+    print(num**2)
+elif op=="cube":
+    print(num**3)
+else:
+    print(exit)
+
+
+
+
+
 
